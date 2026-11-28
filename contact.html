@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | My HTML Website</title>
+</head>
+<body>
+  <header>
+    <h1>Contact Me</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="projects.html">Projects</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <hr>
+
+  <main>
+    <form action="#" method="post">
+      <p>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+
+      <p>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="course">Branch:</label><br>
+        <select id="course" name="course">
+          <option>CSE</option>
+          <option>CSE (AI &amp; ML)</option>
+          <option>ECE</option>
+          <option>Other</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+      </p>
+
+      <p>
+        <button type="submit">Send message</button>
+      </p>
+    </form>
+  </main>
+
+  <hr>
+  <footer>
+    <p>&copy; 2026 Praneeth Narasimha. Built with HTML only.</p>
+  </footer>
+</body>
+</html>
